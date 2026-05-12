@@ -12,7 +12,7 @@
     "csv-parser": "^3.0.0",
     "csv-writer": "^1.6.0",
     "express": "^4.17.1",
-    "ws": "^7.4.5"
+    "ws": "^8.20.1"
   },
   "scripts": {
     "start": "concurrently \"node app.js\" \"node ais_stream.js\"",
